@@ -21,8 +21,7 @@ public class PythonCall implements UDF10 {
             jep.eval("sys.path.append('" + syspath + "/" + modularname + "')");
             jep.eval("import " + modularname1);
             jep.eval("import " + modularname);
-            al.add(jep);
-
+            al.add(jep);# ## ### # 
         }
         String pre = null;
         Object o1 = al.get(0);
